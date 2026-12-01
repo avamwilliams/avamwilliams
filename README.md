@@ -1,10 +1,10 @@
 ## Hello! My name is Ava Williams, I am a fourth year Computer Science major at UCR 🐻
 
- I am currently leading a team of undergraduate engineering students under the Society of Women Engineer's chapter here at UCR. We are developing a micromobility classifier + speed logging system! 🛴🚲
+ I am currently leading a team of undergraduate engineering students under the Society of Women Engineer's chapter here at UCR. We are developing a micromobility classifier + speed logging system!
 
-Last year I contributed to SWE's previous Team Tech project, [SOLARA](https://github.com/rewamasri/solara-server) ☀️, through developing an ML model (Random Forest, Isolation Forest, K-means clustering) which took in soil features to classify soil health and detect anomalies in the soil to help our campus's farmers! 
+Last year I contributed to SWE's previous Team Tech project, [SOLARA](https://github.com/rewamasri/solara-server) , through developing an ML model (Random Forest, Isolation Forest, K-means clustering) which took in soil features to classify soil health and detect anomalies in the soil to help our campus's farmers! 
 
-This spring my team and I won third place in BearHack 2026 developing [HealthHop](https://github.com/avamwilliams/bearhack26) 🐰⚕️, an intrusion detection system for IoMT devices. We trained our model on the [WUSTL EHMS 2020 Dataset](https://www.cse.wustl.edu/~jain/ehms/index.html) Our model produced a weighted severity score (50% Random Forest Attack Probability, 30% Isolation Forest Score, 20% Autoencoder Norm) as well as produce security remediation steps! 
+This spring my team and I won third place in BearHack 2026 developing [HealthHop](https://github.com/avamwilliams/bearhack26) , an intrusion detection system for IoMT devices. We trained our model on the [WUSTL EHMS 2020 Dataset](https://www.cse.wustl.edu/~jain/ehms/index.html) Our model produced a weighted severity score (50% Random Forest Attack Probability, 30% Isolation Forest Score, 20% Autoencoder Norm) as well as produce security remediation steps! 
 
 <!--
 **avamwilliams/avamwilliams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
